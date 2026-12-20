@@ -1,0 +1,72 @@
+#================
+#|Neovim and Vim|
+#================
+
+#swap files
+*.swp
+*.swo
+*.swn
+*.swm
+*.swl
+
+#backup files
+*~
+*.bak
+*.orig
+
+#undo files
+*.un~
+.undo/
+undo/
+
+#session files
+Session.vim
+Sessionx.vim
+sessions/
+.session/
+
+#editor state
+*.shada
+*.shada.tmp.*
+.netrwhist
+
+#generated help tags
+doc/tags
+
+#=========
+#|Plugins|
+#=========
+
+#locally installed plugins
+/pack/
+/site/pack
+
+#generated treesitter parsers
+/parser/*.so
+/parser/*.dll
+/parser/*.dylib
+
+#===================
+#|Local Perferences|
+#===================
+
+#machine-specific configuration
+/lua/caesar/local.lua
+/lua/caesar/local
+/local.lua
+
+#environment variables
+.env
+.env.*
+!.env.example
+
+#====================
+#|Logs and Temporary|
+#====================
+
+*.log
+*.tmp
+*.temp
+*.cache
+.cache/
+tmp/
